@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#0f6b5c">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>دليل التعليم المغربي</title>
+<style>
+:root{--g:#0f6b5c;--g2:#14907c;--bg:#f4f7f6;--card:#fff;--tx:#17302b;--mu:#5d716c;--bd:#dfe8e5;--of:#0f6b5c;--pu:#2563a8;--co:#a86a12}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1816;--card:#16231f;--tx:#e6f1ee;--mu:#9bb3ad;--bd:#25382f;--of:#4fd1b5;--pu:#7ab3f0;--co:#e6b35f}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.6;padding-bottom:76px}
+header{background:linear-gradient(135deg,var(--g),var(--g2));color:#fff;padding:20px 16px 56px}
+header h1{margin:0;font-size:1.45rem}
+header p{margin:4px 0 0;opacity:.9;font-size:.9rem}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+.search{margin-top:-30px;position:relative}
+.search input{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:1rem;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.search input:focus{outline:2px solid var(--g2)}
+nav{position:fixed;bottom:0;inset-inline:0;background:var(--card);border-top:1px solid var(--bd);display:flex;z-index:5;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;border:0;background:none;color:var(--mu);padding:9px 2px 8px;font:inherit;font-size:.72rem;cursor:pointer}
+nav button b{display:block;font-size:1.25rem;font-weight:400}
+nav button.on{color:var(--g);font-weight:700}
+@media(prefers-color-scheme:dark){nav button.on{color:var(--of)}}
+h2{font-size:1.05rem;margin:22px 0 8px}
+.note{background:var(--card);border:1px dashed var(--bd);border-radius:12px;padding:10px 12px;color:var(--mu);font-size:.82rem;margin:12px 0}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:14px 0}
+.panel label{display:block;font-size:.82rem;color:var(--mu);margin:8px 0 3px}
+.panel select{width:100%;padding:11px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit}
+.row{display:flex;gap:8px}.row>div{flex:1}
+.btn{display:block;width:100%;margin-top:12px;padding:12px;border:0;border-radius:12px;background:var(--g);color:#fff;font:inherit;font-weight:700;cursor:pointer;text-align:center;text-decoration:none}
+.btn.alt{background:var(--bg);color:var(--tx);border:1px solid var(--bd);font-weight:400;margin-top:8px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;margin:10px 0;display:block;color:inherit;text-decoration:none;position:relative}
+.card h3{margin:0 0 3px;font-size:.98rem;padding-inline-end:34px}
+.card p{margin:0;color:var(--mu);font-size:.85rem}
+.card .host{direction:ltr;text-align:right;font-size:.72rem;color:var(--mu);margin-top:5px;word-break:break-all}
+.tag{display:inline-block;font-size:.68rem;padding:1px 8px;border-radius:99px;border:1px solid currentColor;margin-inline-end:5px;margin-bottom:4px}
+.t-of{color:var(--of)}.t-pu{color:var(--pu)}.t-co{color:var(--co)}
+.fav{position:absolute;top:8px;inset-inline-end:8px;border:0;background:none;font-size:1.3rem;color:var(--mu);cursor:pointer;padding:4px 8px}
+.fav.on{color:#e0a800}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 13px;font:inherit;font-size:.82rem;cursor:pointer}
+.chip.on{background:var(--g);color:#fff;border-color:var(--g)}
+.empty{text-align:center;color:var(--mu);padding:26px 0}
+.sec{display:none}.sec.on{display:block}
+footer{color:var(--mu);font-size:.75rem;text-align:center;padding:20px 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.tile{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 10px;text-align:center;cursor:pointer;font:inherit;color:var(--tx)}
+.tile b{display:block;font-size:1.7rem;font-weight:400}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>📚 دليل التعليم المغربي</h1><p>روابط منظمة للامتحانات والمباريات والدروس، من مصادر رسمية وعامة</p></div></header>
+<div class="wrap">
+<div class="search"><input id="q" type="search" placeholder="ابحث: رياضيات، مباراة التعليم، ENSA، طب..." autocomplete="off"></div>
+
+<section id="s-home" class="sec on">
+<div class="grid">
+<button class="tile" data-go="bac"><b>🎓</b>الباكالوريا</button>
+<button class="tile" data-go="uni"><b>🏛️</b>الجامعة والإجازة</button>
+<button class="tile" data-go="con"><b>📋</b>المباريات والتوظيف</button>
+<button class="tile" data-go="cou"><b>📖</b>دروس وموارد</button>
+</div>
+<div class="note"><b>مهم:</b> هذا التطبيق يجمع <b>روابط فقط</b> نحو مواقع أخرى. لا يحتفظ بأي امتحان أو تصحيح. حقوق المحتوى لأصحابه. المواقع الخاصة (غير الحكومية) تحمل وسم «مجتمعي» وليست رسمية.</div>
+<h2>⭐ مفضلتي</h2><div id="favs"></div>
+</section>
+
+<section id="s-bac" class="sec">
+<div class="panel">
+<b>ابحث عن امتحان باكالوريا</b>
+<label>المستوى</label>
+<select id="b-lvl"><option value="الامتحان الوطني الموحد">الثانية باكالوريا (وطني)</option><option value="الامتحان الجهوي الموحد">الأولى باكالوريا (جهوي)</option></select>
+<label>المسلك</label>
+<select id="b-br"></select>
+<div class="row"><div><label>المادة</label><select id="b-sub"></select></div><div><label>السنة</label><select id="b-yr"></select></div></div>
+<a class="btn" id="b-go1" target="_blank" rel="noopener noreferrer">ابحث في موقع الوزارة الرسمي</a>
+<a class="btn alt" id="b-go2" target="_blank" rel="noopener noreferrer">ابحث في Moutamadris (مجتمعي)</a>
+<a class="btn alt" id="b-go3" target="_blank" rel="noopener noreferrer">ابحث في AlloSchool (مجتمعي)</a>
+<a class="btn alt" id="b-go4" target="_blank" rel="noopener noreferrer">بحث عام في الإنترنت</a>
+</div>
+<div class="note">الأزرار تفتح نتائج بحث في Google مقيدة بالموقع المختار. لا يوجد ربط مباشر بملف الامتحان، لأن المواقع لا توفر عناوين ثابتة لكل مسلك ومادة وسنة.</div>
+<h2>مصادر الباكالوريا</h2><div class="list" data-cat="bac"></div>
+</section>
+
+<section id="s-uni" class="sec">
+<div class="panel">
+<b>جامعتك وامتحاناتها السابقة</b>
+<label>الجامعة</label><select id="u-un"></select>
+<label>الشعبة أو المؤسسة</label>
+<select id="u-fac"><option value="">الكل</option><option>كلية العلوم</option><option>كلية العلوم والتقنيات FST</option><option>كلية الحقوق والاقتصاد FSJES</option><option>كلية الآداب والعلوم الإنسانية</option><option>كلية الطب والصيدلة</option><option>المدرسة الوطنية للعلوم التطبيقية ENSA</option><option>المدرسة العليا للتكنولوجيا EST</option></select>
+<label>المستوى (سداسي)</label>
+<select id="u-sem"><option value="">الكل</option><option>S1</option><option>S2</option><option>S3</option><option>S4</option><option>S5</option><option>S6</option></select>
+<a class="btn" id="u-go1" target="_blank" rel="noopener noreferrer">🏛️ افتح موقع الجامعة</a>
+<a class="btn alt" id="u-go2" target="_blank" rel="noopener noreferrer">ابحث عن امتحانات سابقة في موقعها</a>
+<a class="btn alt" id="u-go3" target="_blank" rel="noopener noreferrer">بحث عام (امتحانات سابقة مع التصحيح)</a>
+</div>
+<h2>مصادر الجامعة والإجازة</h2><div class="list" data-cat="uni"></div>
+</section>
+
+<section id="s-con" class="sec">
+<div class="chips" id="con-chips"></div>
+<div class="list" data-cat="con"></div>
+</section>
+
+<section id="s-cou" class="sec">
+<div class="list" data-cat="cou"></div>
+</section>
+
+<section id="s-res" class="sec"><h2>نتائج البحث</h2><div id="res"></div></section>
+
+<footer>نسخة تجريبية خاصة. بدون حسابات، بدون إعلانات، بدون جمع بيانات. المفضلة تبقى على جهازك فقط.<br>الروابط الخارجية قد تتغير، تحقق من الموقع الرسمي دائماً.</footer>
+</div>
+<nav>
+<button data-go="home" class="on"><b>🏠</b>الرئيسية</button>
+<button data-go="bac"><b>🎓</b>باك</button>
+<button data-go="uni"><b>🏛️</b>جامعة</button>
+<button data-go="con"><b>📋</b>مباريات</button>
+<button data-go="cou"><b>📖</b>دروس</button>
+</nav>
+<script>const SRC=[
+// ---- BAC
+{c:"bac",k:"of",t:"وزارة التربية الوطنية: مواضيع امتحانات الباكالوريا 2026",d:"الصفحة الرسمية لمواضيع امتحانات الباكالوريا لدورة 2026.",u:"https://www.men.gov.ma/fr/notes/sujets-des-examens-de-baccalaur%C3%A9at-2026",w:"باك وطني 2026 مواضيع الوزارة bac sujets"},
+{c:"bac",k:"of",t:"الامتحان الوطني الموحد لنيل شهادة البكالوريا 2026",d:"صفحة الوزارة الخاصة بالامتحان الوطني الموحد: الإعلانات والمعلومات الرسمية.",u:"https://www.men.gov.ma/index.php/%D9%85%D8%B0%D9%83%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF-%D9%84%D9%86%D9%8A%D9%84-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7-2026",w:"وطني موحد 2026 تواريخ"},
+{c:"bac",k:"of",t:"نتائج الدورة العادية للباكالوريا (يونيو 2026)",d:"إعلان الوزارة عن نتائج الدورة العادية.",u:"https://www.men.gov.ma/fr/node/1814",w:"نتائج باك resultats"},
+{c:"bac",k:"of",t:"المركز الوطني للتقويم والامتحانات (مواضيع الامتحانات الإشهادية)",d:"المنصة التي تنشر مواضيع الامتحانات الإشهادية (باك، جهوي، إعدادي). تعذر فحص العنوان آلياً، قد يكون بطيئاً.",u:"https://cnee.men.gov.ma/",w:"cnee ncee امتحانات اشهادية جهوي"},
+{c:"bac",k:"of",t:"TelmidTICE: موارد الوزارة الرقمية للتلاميذ",d:"منصة رسمية بدروس وموارد حسب المستوى.",u:"https://telmidtice.men.gov.ma/Home/Index",w:"telmidtice دروس رسمي"},
+{c:"bac",k:"pu",t:"Moutamadris: فضاء التلاميذ والأساتذة",d:"موقع خاص شهير بالامتحانات والدروس والتوجيه. غير حكومي.",u:"https://moutamadris.ma/students/",w:"moutamadris امتحانات باك دروس"},
+{c:"bac",k:"pu",t:"أرشيف الامتحان الوطني الموحد 2008-2025 (موقع Wadifa-info)",d:"فهرس بالسنوات يحيل إلى مواضيع الوزارة وعناصر الإجابة. موقع خاص.",u:"https://www.wadifa-info.com/%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D8%A8%D8%A7%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7",w:"2008 2025 عناصر الاجابة"},
+{c:"bac",k:"pu",t:"AlloSchool: دروس وتمارين وامتحانات المغرب",d:"دروس وتمارين ومواضيع حسب المستوى والمسلك. بعض المحتوى مدفوع (Premium).",u:"https://www.alloschool.com/category/morocco?hl=fr",w:"alloschool cours exercices"},
+{c:"bac",k:"pu",t:"9rayti: التوجيه والتعليم في المغرب",d:"دروس وامتحانات وأخبار التوجيه. موقع خاص.",u:"https://www.9rayti.com/",w:"9rayti توجيه"},
+{c:"bac",k:"pu",t:"تجميع مواضيع الاقتصاد والتدبير 2016-2025",d:"مثال على أرشيف حسب المسلك (علوم اقتصادية وتدبير).",u:"https://www.wajahnibdarija.com/2025/12/2016-2025_9.html",w:"اقتصاد تدبير محاسبة"},
+// ---- UNI
+{c:"uni",k:"of",t:"وزارة التعليم العالي: لائحة الجامعات والمؤسسات",d:"بوابة الوزارة ولائحة الجامعات العمومية.",u:"https://www.enssup.gov.ma/ar",w:"enssup التعليم العالي جامعات"},
+{c:"uni",k:"of",t:"وزارة التعليم العالي: الولوج والمباريات",d:"صفحة الإعلانات الرسمية للولوج للمؤسسات ذات الاستقطاب المحدود.",u:"https://www.enssup.gov.ma/en/admissions-et-concours",w:"admissions concours ولوج"},
+{c:"uni",k:"of",t:"Cursussup: التسجيل القبلي بعد الباك",d:"المنصة الرسمية لترشيحات ENSA وENCG وغيرها. تعذر فحص العنوان آلياً.",u:"https://www.cursussup.gov.ma/",w:"cursussup preinscription ensa encg"},
+{c:"uni",k:"pu",t:"المنصة الوطنية MOOC لجامعة محمد الخامس",d:"دورات مفتوحة من جامعة مغربية.",u:"https://mooc.um5.ac.ma/",w:"mooc um5 cours en ligne"},
+{c:"uni",k:"pu",t:"ESEFA MOOCs (جامعة ابن زهر)",d:"دورات مفتوحة من جامعة ابن زهر بأكادير.",u:"https://esefa-moocs.uiz.ac.ma/about",w:"mooc uiz agadir"},
+{c:"uni",k:"pu",t:"ExamMaroc: امتحانات الجامعات مع التصحيح",d:"أرشيف خاص لامتحانات الإجازة حسب الجامعة والشعبة. تحقق من الحقوق قبل التحميل.",u:"https://www.exammaroc.online/universites/mohammed-v/histoire-civilisation",w:"exammaroc licence امتحانات جامعية"},
+// ---- CONCOURS
+{c:"con",g:"teach",k:"of",t:"إعلان مباريات المراكز الجهوية لمهن التربية والتكوين (نونبر 2026)",d:"إعلان الوزارة الرسمي للدورة الحالية.",u:"https://www.men.gov.ma/index.php/tzm/node/2154",w:"مباراة التعليم crmef نونبر 2026"},
+{c:"con",g:"teach",k:"of",t:"الوزارة: صفحة المباريات",d:"الصفحة الرسمية لمباريات الوزارة.",u:"https://pw.men.gov.ma/fr/concours",w:"concours men مباريات"},
+{c:"con",g:"teach",k:"of",t:"Wolouj: التسجيل في مباراة التعليم",d:"منصة التسجيل المذكورة في الإعلانات. تعذر فحص العنوان آلياً.",u:"https://wolouj.men.gov.ma/",w:"wolouj تسجيل مباراة التعليم"},
+{c:"con",g:"teach",k:"pu",t:"نماذج امتحانات مباراة التعليم مع التصحيح (2000-2026)",d:"أرشيف خاص حسب السنة والتخصص. تحقق من الحقوق.",u:"https://www.wadifa-info.com/%D9%86%D9%85%D8%A7%D8%B0%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85",w:"نماذج مباراة التعليم علوم التربية رياضيات"},
+{c:"con",g:"teach",k:"pu",t:"Mesconcours: مباريات التعليم والكفاءة المهنية",d:"نماذج مصححة حسب المادة.",u:"https://mesconcours.ma/ar/concours/enseignement/",w:"mesconcours التعليم الكفاءة المهنية"},
+{c:"con",g:"teach",k:"pu",t:"نماذج مباراة التعليم الابتدائي 2016-2025",d:"فهرس للتعليم الابتدائي.",u:"https://www.mihnaplus.com/2026/08/namadij-mobarat-taalim-ibtidai-2016-2025-pdf-tashih.html",w:"ابتدائي"},
+{c:"con",g:"pub",k:"of",t:"بوابة التشغيل العمومي",d:"البوابة الرسمية لكل مباريات الإدارات العمومية.",u:"https://www.emploi-public.ma/ar/",w:"emploi public مباريات توظيف وظيفة عمومية"},
+{c:"con",g:"pub",k:"pu",t:"Alwadifa-Maroc: بوابة الوظائف",d:"موقع خاص يجمع إعلانات المباريات.",u:"https://alwadifa-maroc.com/",w:"alwadifa وظيفة"},
+{c:"con",g:"post",k:"of",t:"مباراة كليات الطب والصيدلة 2026/2027 (الرباط)",d:"إعلان رسمي من كلية الطب والصيدلة بالرباط.",u:"https://fmp.um5.ac.ma/node/annoncecoucours20262026",w:"طب صيدلة medecine fmp"},
+{c:"con",g:"post",k:"of",t:"ENSA: مباراة الولوج (جامعة محمد الأول)",d:"مثال على إعلان رسمي لمباراة المدارس الوطنية للعلوم التطبيقية.",u:"https://www.ump.ma/fr/notes/concours-dacces-au-cycle-preparatoire-integre",w:"ensa concours oujda"},
+{c:"con",g:"post",k:"pu",t:"ENSA Maroc: دليل المباريات",d:"موقع خاص عن مباريات ENSA.",u:"https://www.ensamaroc.com/",w:"ensa"},
+{c:"con",g:"post",k:"pu",t:"Mesconcours: مواضيع مباريات المدارس العليا",d:"مواضيع مصححة لـ ENSIAS وENSAM وغيرها.",u:"https://mesconcours.ma/",w:"ensias ensam encg annales sujets"},
+{c:"con",g:"post",k:"pu",t:"Concours ENSAM: تحضير ومواضيع سابقة",d:"موقع خاص.",u:"https://concourspost-bac.ma/ensam",w:"ensam sujets"},
+{c:"con",g:"post",k:"pu",t:"Maths en CPGE: مواضيع CNC (MP)",d:"أرشيف مواضيع للأقسام التحضيرية، من موقع أساتذة.",u:"https://mathencpge.ma/annales/mp.html",w:"cnc cpge mp annales"},
+// ---- COURSES
+{c:"cou",k:"of",t:"TelmidTICE (الوزارة)",d:"دروس رسمية رقمية حسب المستوى.",u:"https://telmidtice.men.gov.ma/Home/Index",w:"دروس ابتدائي اعدادي ثانوي"},
+{c:"cou",k:"pu",t:"AlloSchool",d:"دروس بالفرنسية والعربية لكل الأسلاك.",u:"https://www.alloschool.com/",w:"cours"},
+{c:"cou",k:"pu",t:"Moutamadris",d:"دروس وملخصات حسب المستوى.",u:"https://moutamadris.ma/",w:"ملخصات"},
+{c:"cou",k:"pu",t:"إدراك Edraak",d:"دورات عربية مجانية.",u:"https://www.edraak.org/",w:"دورات مجانية عربية mooc"},
+{c:"cou",k:"pu",t:"أكاديمية خان بالعربية",d:"رياضيات وعلوم مجاناً.",u:"https://ar.khanacademy.org/",w:"khan رياضيات"},
+{c:"cou",k:"pu",t:"UM5 MOOC",d:"دورات جامعية مفتوحة.",u:"https://mooc.um5.ac.ma/",w:"mooc"}
+];
+const UNIS=[
+["جامعة محمد الخامس بالرباط","https://um5.ac.ma/","um5.ac.ma"],
+["جامعة الحسن الثاني بالدار البيضاء","https://www.univh2c.ma/","univh2c.ma"],
+["جامعة سيدي محمد بن عبد الله بفاس","https://www.usmba.ac.ma/","usmba.ac.ma"],
+["جامعة القاضي عياض بمراكش","https://www.uca.ma/","uca.ma"],
+["جامعة عبد المالك السعدي (تطوان وطنجة)","https://www.uae.ac.ma/","uae.ac.ma"],
+["جامعة ابن طفيل بالقنيطرة","https://www.uit.ac.ma/","uit.ac.ma"],
+["جامعة ابن زهر بأكادير","https://www.uiz.ac.ma/","uiz.ac.ma"],
+["جامعة مولاي إسماعيل بمكناس","https://www.umi.ac.ma/","umi.ac.ma"],
+["جامعة الحسن الأول بسطات","https://www.uh1.ac.ma/","uh1.ac.ma"],
+["جامعة السلطان مولاي سليمان ببني ملال","https://www.usms.ac.ma/","usms.ac.ma"],
+["جامعة شعيب الدكالي بالجديدة","https://www.ucd.ac.ma/","ucd.ac.ma"],
+["جامعة محمد الأول بوجدة","https://www.ump.ma/","ump.ma"]
+];
+const BRANCHES=["علوم رياضية أ","علوم رياضية ب","علوم فيزيائية","علوم الحياة والأرض","علوم زراعية","علوم وتكنولوجيات كهربائية","علوم وتكنولوجيات ميكانيكية","علوم اقتصادية","علوم التدبير المحاسباتي","الآداب","العلوم الإنسانية","اللغة العربية","الشريعة","أصول الدين"];
+const SUBJECTS=["الرياضيات","الفيزياء والكيمياء","علوم الحياة والأرض","الفلسفة","اللغة العربية","اللغة الفرنسية","اللغة الإنجليزية","التربية الإسلامية","التاريخ والجغرافيا","الاقتصاد والتنظيم الإداري للمقاولات","المحاسبة والرياضيات المالية","علوم المهندس","الإعلاميات"];
+const GROUPS=[["all","الكل"],["teach","مباراة التعليم"],["pub","التوظيف العمومي"],["post","ما بعد الباك والمدارس"]];
+</script>
+<script>const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const KIND={of:["رسمي","t-of"],pu:["مجتمعي","t-pu"]};
+let favs=[];try{favs=JSON.parse(localStorage.getItem("fav")||"[]")}catch(e){}
+const save=()=>{try{localStorage.setItem("fav",JSON.stringify(favs))}catch(e){}};
+const norm=s=>(s||"").toLowerCase().replace(/[\u064B-\u065F\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه");
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const host=u=>{try{return new URL(u).hostname}catch(e){return u}};
+function card(s){const i=SRC.indexOf(s),k=KIND[s.k],f=favs.includes(s.u);
+return `<div class="card"><button class="fav ${f?"on":""}" data-fav="${i}" aria-label="مفضلة">${f?"★":"☆"}</button><a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none"><span class="tag ${k[1]}">${k[0]}</span><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><div class="host">${esc(host(s.u))}</div></a></div>`}
+let grp="all";
+function render(){$$(".list").forEach(el=>{const c=el.dataset.cat;let a=SRC.filter(s=>s.c==c);if(c=="con"&&grp!="all")a=a.filter(s=>s.g==grp);
+a.sort((x,y)=>(x.k=="of"?0:1)-(y.k=="of"?0:1));el.innerHTML=a.map(card).join("")});
+const fl=SRC.filter(s=>favs.includes(s.u));$("#favs").innerHTML=fl.length?fl.map(card).join(""):'<div class="empty">اضغط ☆ على أي مصدر ليظهر هنا</div>';}
+$("#con-chips").innerHTML=GROUPS.map(g=>`<button class="chip ${g[0]=="all"?"on":""}" data-g="${g[0]}">${g[1]}</button>`).join("");
+document.addEventListener("click",e=>{const t=e.target;
+if(t.dataset.fav!=null){const u=SRC[+t.dataset.fav].u;favs=favs.includes(u)?favs.filter(x=>x!=u):[...favs,u];save();render();search();return}
+if(t.dataset.g){grp=t.dataset.g;$$("#con-chips .chip").forEach(c=>c.classList.toggle("on",c==t));render();return}
+const go=t.closest("[data-go]");if(go)show(go.dataset.go)});
+let cur="home";
+function show(n){cur=n;$$(".sec").forEach(s=>s.classList.toggle("on",s.id=="s-"+n));$$("nav button").forEach(b=>b.classList.toggle("on",b.dataset.go==n));scrollTo(0,0)}
+function search(){const q=norm($("#q").value.trim());if(!q){if(cur=="res")show("home");return}
+const w=q.split(/\s+/);const a=SRC.filter(s=>{const h=norm(s.t+" "+s.d+" "+s.w+" "+host(s.u));return w.every(x=>h.includes(x))});
+$("#res").innerHTML=a.length?a.map(card).join(""):'<div class="empty">لا نتائج. جرّب كلمة أخرى.</div>';show("res")}
+$("#q").addEventListener("input",search);
+// Bac finder
+const opt=(a,sel)=>a.map(x=>`<option>${x}</option>`).join("");
+$("#b-br").innerHTML=opt(BRANCHES);$("#b-sub").innerHTML=opt(SUBJECTS);
+const Y=[];for(let y=2026;y>=2008;y--)Y.push(y);$("#b-yr").innerHTML=opt(Y);
+const G=q=>"https://www.google.com/search?q="+encodeURIComponent(q);
+function bac(){const l=$("#b-lvl").value,b=$("#b-br").value,s=$("#b-sub").value,y=$("#b-yr").value;
+const base=`${l} ${y} ${s} ${b} مع عناصر الإجابة`;
+$("#b-go1").href=G(base+" site:men.gov.ma");$("#b-go2").href=G(base+" site:moutamadris.ma");$("#b-go3").href=G(base+" site:alloschool.com");$("#b-go4").href=G(base)}
+["b-lvl","b-br","b-sub","b-yr"].forEach(i=>$("#"+i).addEventListener("change",bac));bac();
+// Uni finder
+$("#u-un").innerHTML=UNIS.map((u,i)=>`<option value="${i}">${u[0]}</option>`).join("");
+function uni(){const u=UNIS[+$("#u-un").value],f=$("#u-fac").value,s=$("#u-sem").value;
+$("#u-go1").href=u[1];$("#u-go2").href=G(`امتحانات سابقة ${f} ${s} site:${u[2]}`);$("#u-go3").href=G(`${u[0]} ${f} ${s} امتحانات سابقة مع التصحيح`)}
+["u-un","u-fac","u-sem"].forEach(i=>$("#"+i).addEventListener("change",uni));uni();
+render();
+if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+if(["bac","uni","con","cou"].includes(location.hash.slice(1)))show(location.hash.slice(1));
+</script>
+</body>
+</html>
